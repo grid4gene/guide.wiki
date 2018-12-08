@@ -1,5 +1,4 @@
-GATK Bundle
-Stephen J Newhouse edited this page on Feb 5, 2017 · 3 revisions
+
 GATK Bundle
 Feb 2017
 `Data at: ftp://gsapubftp-anonymous@ftp.broadinstitute.org`
